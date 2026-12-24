@@ -1,0 +1,6 @@
+[{"id":"cap","name":"Monogram cap","category":"Headwear","price":1299,"sizes":[]},
+{"id":"tote","name":"Structured tote","category":"Carry","price":3999,"sizes":[]},
+{"id":"shirt","name":"Overshirt","category":"Layering","price":3499,"sizes":["XS","S","M","L","XL"]},
+{"id":"scarf","name":"Monogram scarf","category":"Accessories","price":1799,"sizes":[]},
+{"id":"pouch","name":"Travel pouch","category":"Carry","price":1499,"sizes":[]},
+{"id":"set","name":"Signature set","category":"Sets","price":7999,"sizes":["XS","S","M","L","XL"]}]
